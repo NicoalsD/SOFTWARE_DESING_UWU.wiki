@@ -5,12 +5,12 @@
 ```java
 public class Carro {
     private String color;
-    private Chasis chassis;
+    private Chasis chasis;
     private List<Llanta> llantas;
 }
 ```
 
-**Responsabilidad**: Representa un carro fabricado con sus componentes.
+**Responsabilidad**: representar carro fabricado con color, chasis y llantas.
 
 ---
 
@@ -28,7 +28,7 @@ public class Planta {
 }
 ```
 
-**Responsabilidad**: Fabrica carros con configuración específica.
+**Responsabilidad**: fabricar carros segun parametros de planta.
 
 ---
 
@@ -40,7 +40,7 @@ public class Fabrica {
 }
 ```
 
-**Responsabilidad**:Gestiona múltiples plantas de fabricación.
+**Responsabilidad**: agrupar y gestionar plantas.
 
 ---
 
@@ -53,7 +53,7 @@ public class Chasis {
 }
 ```
 
-**Responsabilidad**: Representa el chassis del carro.
+**Responsabilidad**: representar chasis del carro.
 
 ---
 
@@ -66,7 +66,7 @@ public class Llanta {
 }
 ```
 
-**Responsabilidad**: Representa una llanta del carro.
+**Responsabilidad**: representar llanta del carro.
 
 ---
 

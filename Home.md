@@ -1,21 +1,22 @@
-# SOFTWARE_DESING_UWU - Proyecto Fabrica de Carros
+# SOFTWARE_DESING_UWU - Fabrica de Carros
 
-## Descripción
-Sistema de gestión para fábrica de carros que permite fabricar vehículos con diferentes configuraciones de llantas, chassis y colores.
+## Descripcion
+Proyecto Java para modelar fabricacion de carros por planta, con configuracion de llantas, chasis y color.
 
-## Estructura del Proyecto
-- **FabricaCarros/**: Paquete principal
-  - `Main.java`: Punto de entrada
-  - `Carro.java`: Representa un carro fabricado
-  - `Planta.java`:Fabrica carros con configuraciones específicas
-  - `Chasis.java`: Defines el chassis del carro
-  - `Llanta.java`: Define las llantas del carro
+## Estructura principal
+- `FabricaCarros/Main.java`: punto de entrada y escenario de ejecucion
+- `FabricaCarros/Planta.java`: fabrica carros segun configuracion de planta
+- `FabricaCarros/Carro.java`: entidad carro
+- `FabricaCarros/Chasis.java`: entidad chasis
+- `FabricaCarros/Llanta.java`: entidad llanta
+- `FabricaCarros/Fabrica.java`: agrupador de plantas
 
-## Tecnologías
+## Tecnologias
 - Java
-- Git
+- Git y GitHub
+- PlantUML (documentacion)
 
-## Wiki
+## Navegacion
 - [Arquitectura](Arquitectura)
-- [Historias de Usuario](Historias-de-Usuario)
 - [Clases](Clases)
+- [Historias de Usuario](Historias-de-Usuario)
